@@ -34,6 +34,18 @@
   一个基于 Keil C51 的 51 单片机塔防项目骨架。项目按 `config / timer / input / entity / game / display / main` 拆分模块，练习定时器节拍、按键扫描、页面状态机、敌人/子弹池和 LCD 显示调度。  
   我在这个项目里重点练习的是：在资源受限的单片机环境下，把游戏逻辑拆成清楚的 C 模块。
 
+- [C51 DS1302 RTC Clock](https://github.com/ianhequn/c51-ds1302-rtc-clock)  
+  一个 DS1302 实时时钟通信 demo，练习 CE/SCLK/IO 三线时序、BCD 转换、寄存器读写和写保护控制。  
+  这个项目帮我把“外设通信”从调用函数变成更底层的位操作和时序理解。
+
+- [C51 Passive Buzzer Demos](https://github.com/ianhequn/c51-passive-buzzer-demos)  
+  一组无源蜂鸣器 demo，从软件延时翻转 IO 到定时器中断产生方波。  
+  我重点理解了 `HalfPeriod` 控制音高、`TimeMs` 控制持续时间，以及 ULN2003 只是驱动电流、不负责产生频率。
+
+- [STM32 Clock System Notes](https://github.com/ianhequn/stm32-clock-system-notes)  
+  一个 STM32 时钟小系统的设计笔记，围绕 74HC595 级联显示、软件时间基准、按键/串口调时和程序分层展开。  
+  这个仓库目前是规划和学习笔记，不是完整固件工程；我用它记录从 51 过渡到 STM32 时，如何把底层驱动、显示、时间管理和交互逻辑拆开。
+
 ## How I Work
 
 - 先把任务拆成输入、输出、核心流程和验证方式。
