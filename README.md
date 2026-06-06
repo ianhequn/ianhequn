@@ -25,6 +25,13 @@
 
 这份总结按 Notion 页面划分，而不是按本地文件夹硬分项目。当前已覆盖：`pcb设计基础 -> 51单片机的原理版绘制`、`基于hi3519dv500的嵌入式开发 -> yolo训练/模型转换/个人理解/生成式数据增强`、`ai特训补习 -> rag 电信学术助手`、`数智代码框架 -> 软件 SPI/OLED/嵌入式分层`。
 
+新拆分的 Notion 结构化项目仓库：
+
+- [51 单片机核心板 JLC 工程](https://github.com/ianhequn/c51-core-board-jlc)
+- [Hi3519DV500 YOLO 训练与 OM 转换](https://github.com/ianhequn/hi3519dv500-yolo-om-deploy)
+- [电信学术 RAG 助手](https://github.com/ianhequn/telecom-rag-assistant)
+- [数智代码框架：嵌入式分层与 SoftSPI/OLED](https://github.com/ianhequn/sz-embedded-code-framework)
+
 ## Featured Projects
 
 ### Embedded / Hardware
